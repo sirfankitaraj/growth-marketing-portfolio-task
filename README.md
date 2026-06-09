@@ -7,8 +7,8 @@ This repository documents the completion of the assigned portfolio task for the 
 ## Tools Installed
 
 - Cursor IDE
-- Claude Code Extension
-- Codex Extension
+- Claude Code for VS Code (Anthropic)
+- Codex – OpenAI's Coding Agent
 - GitHub
 
 ## Steps Completed
@@ -46,3 +46,11 @@ Growth marketers increasingly use AI tools for content creation, campaign planni
 - AI-assisted workflows
 - Documentation practices
 - Independent problem solving
+
+## Additional Completion Notes
+
+- Installed Cursor IDE successfully.
+- Connected GitHub account to Cursor.
+- Installed Claude Code extension by Anthropic.
+- Installed Codex extension by OpenAI.
+- Created and documented a public GitHub repository.
